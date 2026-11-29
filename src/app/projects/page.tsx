@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { preload } from "react-dom";
 import { ProjectsGrid } from "@/components/sections/ProjectsGrid";
 import { Tag } from "@/components/ui/Tag";
 import { publishedProjects } from "@/content/projects";
+import { getCardImageSrc, getImageSrcSet } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "All Projects",
@@ -12,6 +14,16 @@ export const metadata: Metadata = {
 };
 
 export default function ProjectsPage() {
+  const firstProject = publishedProjects[0];
+  if (firstProject) {
+    preload(getCardImageSrc(firstProject.cover), {
+      as: "image",
+      imageSrcSet: getImageSrcSet(firstProject.cover),
+      imageSizes: "(max-width: 768px) 92vw, 32vw",
+      fetchPriority: "high",
+    });
+  }
+
   return (
     <div className="pt-28 pb-20 md:pt-32">
       <div className="container-editorial">
