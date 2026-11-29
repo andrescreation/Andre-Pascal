@@ -5,7 +5,7 @@
       "url": [
         "http://localhost:3000/",
         "http://localhost:3000/projects",
-        "http://localhost:3000/projects/pepsa"
+        "http://localhost:3000/projects/dripnex"
       ],
       "numberOfRuns": 3,
       "settings": {

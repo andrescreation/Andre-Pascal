@@ -44,7 +44,7 @@ test.describe("SEO and metadata", () => {
     const routes = [
       "/",
       "/projects",
-      "/projects/pepsa",
+      "/projects/dripnex",
       "/about",
       "/skills",
       "/experience",

@@ -99,16 +99,16 @@ async function run() {
   );
 
   const projectImages = {
-    pepsa: ["cover", "dashboard"],
-    "mysounds-global": ["cover", "storefront"],
-    supashop: ["cover", "catalogue"],
+    dripnex: ["cover", "detail"],
+    finova: ["cover", "detail"],
+    dashboard: ["cover", "detail"],
+    evasion: ["cover", "detail"],
+    maison: ["cover", "detail"],
+    "momo-x": ["cover", "detail"],
+    portfolio: ["cover", "detail"],
     supadex: ["cover", "detail"],
-    "andre-creations-portfolio": ["cover", "detail"],
-    supadao: ["cover", "detail"],
-    "supacore-design-system": ["cover", "components"],
-    "apus-industries": ["cover", "packaging"],
-    amyola: ["cover", "detail"],
-    trenztech: ["cover", "detail"],
+    hously: ["cover", "detail"],
+    infiner: ["cover", "detail"],
   };
 
   for (const [slug, imgs] of Object.entries(projectImages)) {
