@@ -19,7 +19,7 @@ export default function ProjectsPage() {
     preload(getCardImageSrc(firstProject.cover), {
       as: "image",
       imageSrcSet: getImageSrcSet(firstProject.cover),
-      imageSizes: "(max-width: 768px) 92vw, 32vw",
+      imageSizes: "(max-width: 640px) 400px, (max-width: 768px) 92vw, 32vw",
       fetchPriority: "high",
     });
   }
