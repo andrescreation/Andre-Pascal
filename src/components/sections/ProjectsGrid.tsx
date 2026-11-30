@@ -49,7 +49,7 @@ export function ProjectsGrid({ projects }: { projects: Project[] }) {
             key={project.slug}
             project={project}
             className="w-full"
-            sizes="(max-width: 768px) 92vw, 32vw"
+            sizes="(max-width: 640px) 400px, (max-width: 768px) 92vw, 32vw"
             priority={idx === 0}
           />
         ))}

@@ -30,7 +30,7 @@ test.describe("case studies", () => {
     isMobile,
   }) => {
     test.skip(Boolean(isMobile), "Desktop side-by-side gallery layout test");
-    await page.goto("/projects/supashop");
+    await page.goto("/projects/dripnex");
 
     const mainBanner = page.getByTestId("case-study-main-banner");
     const mainBox = await mainBanner.boundingBox();
@@ -58,11 +58,11 @@ test.describe("case studies", () => {
 
     // First thumbnail is the main cover; clicking second thumbnail switches main banner to second image, clicking first switches back
     const mainImg = mainBanner.locator("img");
-    await expect(mainImg).toHaveAttribute("src", /\/images\/projects\/supashop\/cover/);
+    await expect(mainImg).toHaveAttribute("src", /\/images\/projects\/dripnex\/cover/);
     await items.nth(1).click();
-    await expect(mainImg).toHaveAttribute("src", /\/images\/projects\/supashop\/catalogue/);
+    await expect(mainImg).toHaveAttribute("src", /\/images\/projects\/dripnex\/detail/);
     await items.nth(0).click();
-    await expect(mainImg).toHaveAttribute("src", /\/images\/projects\/supashop\/cover/);
+    await expect(mainImg).toHaveAttribute("src", /\/images\/projects\/dripnex\/cover/);
   });
 
   test("draft project slugs return 404", async ({ page }) => {
