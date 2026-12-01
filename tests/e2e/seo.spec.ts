@@ -7,8 +7,8 @@ test.describe("SEO and metadata", () => {
     expect(res.status()).toBe(200);
     const body = await res.text();
 
-    expect(body).toContain("https://andrescreation.vercel.app");
-    expect(body).toContain("https://andrescreation.vercel.app/projects");
+    expect(body).toContain("https://andres-creation.vercel.app");
+    expect(body).toContain("https://andres-creation.vercel.app/projects");
     for (const p of publishedProjects) {
       expect(body).toContain(`/projects/${p.slug}`);
     }
@@ -21,7 +21,7 @@ test.describe("SEO and metadata", () => {
     const res = await request.get("/robots.txt");
     expect(res.status()).toBe(200);
     const body = await res.text();
-    expect(body).toContain("Sitemap: https://andrescreation.vercel.app/sitemap.xml");
+    expect(body).toContain("Sitemap: https://andres-creation.vercel.app/sitemap.xml");
   });
 
   test("home has valid JSON-LD Person schema", async ({ page }) => {
@@ -34,7 +34,7 @@ test.describe("SEO and metadata", () => {
     expect(person).toBeTruthy();
     expect(person!.name).toBe("Andre Pascal");
     expect(person!.email).toBe("andrescreation1@gmail.com");
-    expect(person!.url).toBe("https://andrescreation.vercel.app");
+    expect(person!.url).toBe("https://andres-creation.vercel.app");
   });
 
   test("routes have unique titles, descriptions, canonicals, and reachable OG images", async ({
