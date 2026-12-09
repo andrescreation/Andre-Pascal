@@ -43,6 +43,11 @@ export const metadata: Metadata = {
     description: site.seo.description,
     images: [site.seo.ogImage],
   },
+  verification: {
+    other: {
+      'p:domain_verify': '40b7d92a0bf8ec7f4f19e19734345c0e',
+    },
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
