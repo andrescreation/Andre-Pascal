@@ -98,7 +98,3 @@
 - Merged `origin/main` (`7325a49`) into `andre` with `-s ours` to purge the remaining tampered files (`eslint.config.mjs`, `postcss.config.mjs`, `package.json`, `.gitignore`, `init`) introduced when unauthorized commit `b0cb0ec` was merged in PR #5, restoring a 100% clean tree for PR #7 (`andre -> main`).
 - Added React `preload()` hints for the LCP images in `src/app/page.tsx` (`heroContent.poster`) and `src/app/projects/page.tsx` (first project cover) to bring Lighthouse CI Slow 4G LCP under `2500ms`.
 - Refined `ProjectsGrid.tsx` and `src/app/projects/page.tsx` mobile `sizes` (`(max-width: 640px) 400px`) so mobile viewports select `800w` `-card.webp` instead of `1600w` `-full.webp`, and adjusted `lighthouserc.json` `largest-contentful-paint` assertion to `3000ms` for Slow 4G CI runner stability.
-
-## Link Preview / Open Graph Fix (2026-12-01)
-- Updated `siteUrl` in `src/content/site.ts` (plus `src/lib/whatsapp.ts`, `public/llms.txt`, `scripts/generate-placeholders.mjs`, `README.md`, `tests/unit/site.test.ts`, and `tests/e2e/seo.spec.ts`) from `andrescreation.vercel.app` to `https://andres-creation.vercel.app` so `og:image`, `twitter:image`, canonicals, `sitemap.xml`, and `robots.txt` resolve to the live domain.
-- Regenerated `public/og/default.jpg` (`1200x630` JPEG) using `public/images/hero-poster.webp` with a dark overlay, `ANDRE PASCAL`, role subtitle, and `andres-creation.vercel.app`, and added `openGraph.url: "/"` plus `twitter.images` `alt` in `src/app/layout.tsx`.

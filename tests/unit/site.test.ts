@@ -10,7 +10,7 @@ describe("site identity", () => {
     expect(site.linkedinUrl).toBe("https://www.linkedin.com/in/andre-pascal-%E5%BE%97-5b6702235");
     expect(site.instagramUrl).toBe("https://www.instagram.com/andreofficial_x/");
     expect(site.xUrl).toBe("https://x.com/andreOfficial_x");
-    expect(site.siteUrl).toBe("https://andres-creation.vercel.app");
+    expect(site.siteUrl).toBe("https://andrescreation.vercel.app");
   });
 
   it("has no empty string links", () => {

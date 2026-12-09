@@ -30,4 +30,4 @@ Target under 5 MB, no audio.
 
 - All day-to-day commits and agent pushes target the `andre` branch, which triggers GitHub Actions CI (`Quality & Tests`) and builds a Vercel Preview deployment.
 - Opening a Pull Request from `andre` into `main` runs the `Quality & Tests` CI workflow and attaches the Vercel Preview URL for final review.
-- Merging the Pull Request into `main` triggers the Vercel Production deployment to `https://andres-creation.vercel.app`.
+- Merging the Pull Request into `main` triggers the Vercel Production deployment to `https://andrescreation.vercel.app`.

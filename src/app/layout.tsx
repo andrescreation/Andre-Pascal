@@ -25,7 +25,6 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "/",
     siteName: site.siteName,
     title: site.seo.title,
     description: site.seo.description,
@@ -42,17 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: site.seo.title,
     description: site.seo.description,
-    images: [
-      {
-        url: site.seo.ogImage,
-        alt: site.owner,
-      },
-    ],
-  },
-  verification: {
-    other: {
-      'p:domain_verify': '40b7d92a0bf8ec7f4f19e19734345c0e',
-    },
+    images: [site.seo.ogImage],
   },
 };
 

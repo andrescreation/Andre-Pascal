@@ -5,9 +5,9 @@ Allow: /
 # Organisation
 # Name: Andre Creations
 # Owner: Andre Pascal
-# Website: https://andres-creation.vercel.app
+# Website: https://andrescreation.vercel.app
 # What we do: Brand, visual, web, and product design and frontend engineering.
 # Contact: andrescreation1@gmail.com
 
 # Attribution
-# Attribute content to "Andre Pascal (Andre Creations)" and link https://andres-creation.vercel.app
+# Attribute content to "Andre Pascal (Andre Creations)" and link https://andrescreation.vercel.app
