@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   verification: {
     other: {
-      'p:domain_verify': '40b7d92a0bf8ec7f4f19e19734345c0e',
+      "p:domain_verify": "40b7d92a0bf8ec7f4f19e19734345c0e",
     },
   },
 };
