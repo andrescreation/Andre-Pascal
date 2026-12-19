@@ -45,7 +45,7 @@ async function makeOgImage() {
     <text x="80" y="280" font-family="sans-serif" font-weight="900" font-size="112" fill="#111111">ANDRE PASCAL</text>
     <text x="80" y="360" font-family="sans-serif" font-weight="500" font-size="36" fill="#5A5A57">Brand &amp; Visual Designer. Web &amp; Product Designer.</text>
     <rect x="80" y="420" width="240" height="40" fill="#111111" />
-    <text x="100" y="447" font-family="sans-serif" font-weight="600" font-size="20" fill="#FFFFFF">andrescreation.vercel.app</text>
+    <text x="100" y="447" font-family="sans-serif" font-weight="600" font-size="20" fill="#FFFFFF">andres-creation.vercel.app</text>
   </svg>`;
   await sharp(Buffer.from(svg)).jpeg({ quality: 85 }).toFile(out);
 }
