@@ -18,7 +18,7 @@ export const site = SiteSchema.parse({
   xUrl: "https://x.com/andreOfficial_x",
   // TODO: [ANDRE: Behance URL or remove]
   // TODO: [ANDRE: Dribbble URL or remove]
-  siteUrl: "https://andrescreation.vercel.app",
+  siteUrl: "https://andres-creation.vercel.app",
   navLinks: [
     { label: "Home", href: "/" },
     { label: "Projects", href: "/projects" },
@@ -42,7 +42,7 @@ export const site = SiteSchema.parse({
     titleTemplate: "%s | Andre Pascal",
     description:
       "Andre Pascal is a brand and visual designer with 6+ years of experience. He designs identities, product interfaces and websites, and builds them with Next.js. Based in Nigeria, working remotely worldwide.",
-    ogImage: "/og/default.jpg",
+    ogImage: "/og/hero-og.jpg",
     keywords: [
       "brand designer",
       "visual designer",

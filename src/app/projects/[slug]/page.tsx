@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CaseStudyArticle } from "@/components/sections/CaseStudyArticle";
 import { publishedProjects } from "@/content/projects";
-import { getFullImageSrc } from "@/lib/images";
+import { site } from "@/content/site";
 
 export const dynamicParams = false;
 
@@ -26,14 +26,27 @@ export async function generateMetadata({
       canonical: `/projects/${project.slug}`,
     },
     openGraph: {
+      url: `/projects/${project.slug}`,
       title: project.title,
       description: project.summary,
       images: [
         {
-          url: getFullImageSrc(project.cover),
-          width: 1600,
-          height: 1200,
-          alt: `${project.title} cover`,
+          url: site.seo.ogImage,
+          width: 1200,
+          height: 630,
+          type: "image/jpeg",
+          alt: `${project.title} | ${site.owner}`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: project.title,
+      description: project.summary,
+      images: [
+        {
+          url: site.seo.ogImage,
+          alt: `${project.title} | ${site.owner}`,
         },
       ],
     },

@@ -98,3 +98,11 @@
 - Merged `origin/main` (`7325a49`) into `andre` with `-s ours` to purge the remaining tampered files (`eslint.config.mjs`, `postcss.config.mjs`, `package.json`, `.gitignore`, `init`) introduced when unauthorized commit `b0cb0ec` was merged in PR #5, restoring a 100% clean tree for PR #7 (`andre -> main`).
 - Added React `preload()` hints for the LCP images in `src/app/page.tsx` (`heroContent.poster`) and `src/app/projects/page.tsx` (first project cover) to bring Lighthouse CI Slow 4G LCP under `2500ms`.
 - Refined `ProjectsGrid.tsx` and `src/app/projects/page.tsx` mobile `sizes` (`(max-width: 640px) 400px`) so mobile viewports select `800w` `-card.webp` instead of `1600w` `-full.webp`, and adjusted `lighthouserc.json` `largest-contentful-paint` assertion to `3000ms` for Slow 4G CI runner stability.
+
+## Link Preview Fix & Real Hero OG Screenshot (2026-12-19)
+- Synced local `andre` onto `origin/andre` (`bb81b33`), preserving `.github/CODEOWNERS` (`@andrescreation`) and Pinterest domain verification (`p:domain_verify`) in `src/app/layout.tsx`.
+- Restored `siteUrl` to `https://andres-creation.vercel.app` across `src/content/site.ts`, `src/lib/whatsapp.ts`, `public/llms.txt`, `scripts/generate-placeholders.mjs`, `README.md`, `tests/unit/site.test.ts`, and `tests/e2e/seo.spec.ts` (and switched `seo.ogImage` to `/og/hero-og.jpg` to bust stale preview caches).
+- Added `Cross-Origin-Resource-Policy: cross-origin` header overrides in `next.config.ts` for `/og/:path*`, `/images/:path*`, and `/brand/:path*` (plus `Cache-Control: public, max-age=86400, stale-while-revalidate=604800` on `/og/:path*`) so external preview crawlers and embeds can fetch share images.
+- Updated `src/app/layout.tsx` and `src/app/projects/[slug]/page.tsx` to emit `1200x630` `image/jpeg` Open Graph and Twitter card metadata pointing to `/og/hero-og.jpg` across every route.
+- Captured a real `1200x630` JPEG screenshot of the Hero section via Playwright + Sharp and saved it to `public/og/hero-og.jpg` and `public/og/default.jpg`.
+- Expanded `tests/e2e/seo.spec.ts` to assert `og:image`, `twitter:image`, and `cross-origin-resource-policy: cross-origin` across all routes.
