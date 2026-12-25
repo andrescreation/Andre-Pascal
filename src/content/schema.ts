@@ -1,5 +1,12 @@
 import { z } from "zod";
 
+export const httpUrlSchema = z
+  .string()
+  .url()
+  .refine((u) => /^https?:\/\//i.test(u), {
+    message: "URL must use http or https",
+  });
+
 export const ProjectSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),
   title: z.string().min(2),
@@ -14,8 +21,8 @@ export const ProjectSchema = z.object({
   outcome: z.string(),
   cover: z.string().startsWith("/images/projects/"),
   gallery: z.array(z.string()).default([]),
-  liveUrl: z.string().url().optional(),
-  codeUrl: z.string().url().optional(),
+  liveUrl: httpUrlSchema.optional(),
+  codeUrl: httpUrlSchema.optional(),
   marqueeRow: z.union([z.literal(1), z.literal(2)]),
   order: z.number(),
   draft: z.boolean().default(false),
@@ -34,15 +41,15 @@ export const SiteSchema = z.object({
   availability: z.string().min(1),
   email: z.string().email(),
   phone: z.string().min(5),
-  whatsappUrl: z.string().url(),
-  githubUrl: z.string().url(),
-  linkedinUrl: z.string().url().optional(),
-  instagramUrl: z.string().url().optional(),
-  xUrl: z.string().url().optional(),
-  behanceUrl: z.string().url().optional(),
-  dribbbleUrl: z.string().url().optional(),
-  socialUrl: z.string().url().optional(),
-  siteUrl: z.string().url(),
+  whatsappUrl: httpUrlSchema,
+  githubUrl: httpUrlSchema,
+  linkedinUrl: httpUrlSchema.optional(),
+  instagramUrl: httpUrlSchema.optional(),
+  xUrl: httpUrlSchema.optional(),
+  behanceUrl: httpUrlSchema.optional(),
+  dribbbleUrl: httpUrlSchema.optional(),
+  socialUrl: httpUrlSchema.optional(),
+  siteUrl: httpUrlSchema,
   navLinks: z.array(
     z.object({
       label: z.string().min(1),

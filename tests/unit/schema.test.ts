@@ -27,4 +27,21 @@ describe("content schemas", () => {
     expect(() => ContactSchema.parse(contactContent)).not.toThrow();
     expect(() => z.array(ProjectSchema).parse(projects)).not.toThrow();
   });
+
+  it("rejects non-HTTP(S) URLs in ProjectSchema", () => {
+    const baseProject = projects[0];
+    expect(() =>
+      ProjectSchema.parse({
+        ...baseProject,
+        liveUrl: "javascript:alert(1)",
+      }),
+    ).toThrow(/URL must use http or https/);
+
+    expect(() =>
+      ProjectSchema.parse({
+        ...baseProject,
+        codeUrl: "javascript:alert(1)",
+      }),
+    ).toThrow(/URL must use http or https/);
+  });
 });
