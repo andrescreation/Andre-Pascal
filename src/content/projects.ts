@@ -74,7 +74,7 @@ const rawProjects: Project[] = [
   {
     slug: "evasion",
     title: "Evasion",
-    category: ["Web", "Brand"],
+    category: ["Web", "Product UI"],
     year: "2026",
     role: "UI/UX & Frontend Developer",
     tools: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
@@ -97,7 +97,7 @@ const rawProjects: Project[] = [
   {
     slug: "maison",
     title: "MAISON",
-    category: ["Web", "Brand"],
+    category: ["Web", "Product UI"],
     year: "2026",
     role: "UI/UX & Frontend Developer",
     tools: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -143,7 +143,7 @@ const rawProjects: Project[] = [
   {
     slug: "portfolio",
     title: "Portfolio",
-    category: ["Web", "Brand"],
+    category: ["Web", "Product UI"],
     year: "2026",
     role: "UI/UX & Frontend Developer",
     tools: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -189,7 +189,7 @@ const rawProjects: Project[] = [
   {
     slug: "hously",
     title: "Hously",
-    category: ["Web", "Brand"],
+    category: ["Web", "Product UI"],
     year: "2026",
     role: "UI/UX & Frontend Developer",
     tools: ["Next.js", "TypeScript", "Tailwind CSS"],
