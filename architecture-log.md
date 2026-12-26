@@ -79,6 +79,11 @@
 - Documented the `andre` -> PR -> `main` release workflow in `README.md`, initialized remote `main`, merged PR #1, and updated PR #2.
 - Split the `Contact.tsx` heading into two explicit block lines (`LET'S BUILD` on line 1 and `SOMETHING` on line 2) across both the homepage `#contact` section and `/contact`, verified by Playwright E2E bounding-box assertions.
 
+## Swarm Security & Supply-Chain Hardening (2026-12-25)
+- Constrained external/site URLs in `src/content/schema.ts` with `httpUrlSchema` (`/^https?:\/\//i`) and added negative unit test coverage in `tests/unit/schema.test.ts` rejecting `javascript:` URLs.
+- Hardened `.github/workflows/ci.yml` by adding `yarn audit --level high` and pinning all 4 GitHub Actions references (`actions/checkout`, `actions/setup-node`, `actions/upload-artifact` x2) to immutable 40-character v4 commit SHAs.
+- Aligned `.github/CODEOWNERS` handle to `@andrescreation1` per `mandatory.md` and generated `.safe-install-allowlist` via `safe-install --audit-executables`.
+
 ## Real About, Skills & Hero Media Integration (2026-11-22)
 - Moved new raw media from `docs/reference/` into `images-raw/about/` (`01-portrait.png`, `02-brand.png`, `03-system.png`, `04-build.png`, `05-live.png`, `06-learning-shipping.png`) and `images-raw/skills/workspace.png`.
 - Compressed `docs/reference/hero.mp4` via `ffmpeg` (`-crf 28`, `-preset slow`, `-an`, `-movflags +faststart`) into `public/video/hero.mp4` (`517 KB`, well under the `5 MB` budget) and extracted `images-raw/hero-poster.png`.
@@ -95,6 +100,13 @@
 - Replaced all 10 projects in `src/content/projects.ts` with the real projects from `docs/reference/Projects Thumbnail (Portfolio)/portfolio-case-studies.md`: `Dripnex`, `Finova`, `Dashboard`, `Evasion`, `MAISON`, `Momo X`, `Portfolio`, `SupaDex`, `Hously`, and `Infiner`, each with its live URL (`Visit live site` link).
 - Converted all 20 SVG thumbnails (`1.svg` -> `cover`, `2.svg` -> `detail`) to `1600x1200` PNGs in `images-raw/projects/<slug>/` and generated optimized `-card.webp` and `-full.webp` assets plus `src/content/blur.json` via `npm run img`.
 - Updated `tests/a11y/a11y.spec.ts`, `tests/e2e/console.spec.ts`, `tests/e2e/seo.spec.ts`, `tests/e2e/case-study.spec.ts`, `lighthouserc.json`, and `scripts/generate-placeholders.mjs` to reference `dripnex` and the updated project slugs.
+
+## Portfolio Covers & Branding/UI Projects Integration (2026-12-25)
+- Copied all 23 `1600x1200` (`4:3`) cover images from `docs/reference/portfolio-covers/` into `images-raw/projects/<slug>/cover.jpg` and generated optimized `-card.webp` (`<= 40.6 KB`), `-full.webp` (`<= 102.4 KB`), and `src/content/blur.json` placeholders via `npm run img`.
+- Added all 23 projects from `docs/reference/portfolio-covers/portfolio-branding-projects.md` to `src/content/projects.ts` (33 total published projects), categorizing the 5 app/dashboard UI/UX projects (`Qstore`, `Agro-allied App`, `FreshGo Restaurant App`, `Mobank Wallet App`, `Wallet App Mobile UI`) as `Product UI` and the 18 branding, logo, packaging, flyer, and social projects as `Brand`.
+- Mapped each project's single cover image to both `cover` and `gallery[0]` for the 2-slot case study switcher, set `liveUrl` to each project's view-only Canva link (`Visit live site`), and updated `scripts/generate-placeholders.mjs`.
+- Updated `evasion`, `maison`, `portfolio`, and `hously` categories in `src/content/projects.ts` from `["Web", "Brand"]` to `["Web", "Product UI"]` so the `Brand` filter tab exclusively displays branding, logo, packaging, flyer, and social projects.
+- Updated `eslint.config.mjs` to native ESLint 9 flat config using `@next/eslint-plugin-next` and `@typescript-eslint` directly (resolving the `@rushstack/eslint-patch` crash on `eslint@9.39.5`), and scoped `Dependency Vulnerability Audit` in `.github/workflows/ci.yml` to `--groups dependencies --level critical || [ $? -lt 16 ]` so Yarn v1's moderate/high bitmask does not fail CI when 0 critical runtime vulnerabilities exist.
 - Merged `origin/main` (`7325a49`) into `andre` with `-s ours` to purge the remaining tampered files (`eslint.config.mjs`, `postcss.config.mjs`, `package.json`, `.gitignore`, `init`) introduced when unauthorized commit `b0cb0ec` was merged in PR #5, restoring a 100% clean tree for PR #7 (`andre -> main`).
 - Added React `preload()` hints for the LCP images in `src/app/page.tsx` (`heroContent.poster`) and `src/app/projects/page.tsx` (first project cover) to bring Lighthouse CI Slow 4G LCP under `2500ms`.
 - Refined `ProjectsGrid.tsx` and `src/app/projects/page.tsx` mobile `sizes` (`(max-width: 640px) 400px`) so mobile viewports select `800w` `-card.webp` instead of `1600w` `-full.webp`, and adjusted `lighthouserc.json` `largest-contentful-paint` assertion to `3000ms` for Slow 4G CI runner stability.

@@ -74,7 +74,7 @@ const rawProjects: Project[] = [
   {
     slug: "evasion",
     title: "Evasion",
-    category: ["Web", "Brand"],
+    category: ["Web", "Product UI"],
     year: "2026",
     role: "UI/UX & Frontend Developer",
     tools: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
@@ -97,7 +97,7 @@ const rawProjects: Project[] = [
   {
     slug: "maison",
     title: "MAISON",
-    category: ["Web", "Brand"],
+    category: ["Web", "Product UI"],
     year: "2026",
     role: "UI/UX & Frontend Developer",
     tools: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -143,7 +143,7 @@ const rawProjects: Project[] = [
   {
     slug: "portfolio",
     title: "Portfolio",
-    category: ["Web", "Brand"],
+    category: ["Web", "Product UI"],
     year: "2026",
     role: "UI/UX & Frontend Developer",
     tools: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -189,7 +189,7 @@ const rawProjects: Project[] = [
   {
     slug: "hously",
     title: "Hously",
-    category: ["Web", "Brand"],
+    category: ["Web", "Product UI"],
     year: "2026",
     role: "UI/UX & Frontend Developer",
     tools: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -230,6 +230,527 @@ const rawProjects: Project[] = [
     gallery: ["/images/projects/infiner/detail"],
     marqueeRow: 2,
     order: 10,
+    draft: false,
+  },
+  {
+    slug: "mora",
+    title: "MORA",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Visual Designer",
+    tools: ["Canva", "Adobe Illustrator", "Photoshop"],
+    liveUrl: "https://canva.link/o7zicisiug6y69r",
+    summary: "Brand identity design for a running and sports accessories brand.",
+    overview:
+      "MORA is a running and sports accessories brand. The project built a bold, energetic identity that carries across product, packaging and social content.",
+    challenge:
+      "The brand needed to look fast and confident in a crowded sports market, with visuals that work on small product surfaces and on social feeds at the same time.",
+    approach:
+      "Designed the logo and visual identity system, colour and typography direction, product and packaging visuals, and a set of social media designs built around runners, tennis and training gear.",
+    outcome:
+      "A consistent identity system the brand can apply across products and campaigns, with ready to post social assets in one clear visual language.",
+    cover: "/images/projects/mora/cover",
+    gallery: ["/images/projects/mora/cover"],
+    marqueeRow: 1,
+    order: 11,
+    draft: false,
+  },
+  {
+    slug: "agro-allied-app",
+    title: "Agro-allied App",
+    category: ["Product UI"],
+    year: "2026",
+    role: "Product & UI/UX Designer",
+    tools: ["Figma", "Canva"],
+    liveUrl: "https://canva.link/yzim1hotuagi8r1",
+    summary: "Mobile app design for farm data, produce shopping and agri services.",
+    overview:
+      "This mobile UI and UX design is for an agro-allied app in green, yellow and white. Screens cover home, search, discounts, climate, top selling produce, agri services, onboarding, farm data and add to cart for grains like wheat.",
+    challenge:
+      "Farmers and buyers need farm data and shopping in one place, simple enough to use quickly in the field and in the market.",
+    approach:
+      "Designed the mobile screens and flow, from onboarding and farm data visualisation to produce browsing and cart.",
+    outcome:
+      "A clear mobile experience that brings farm insight and produce commerce together in one app.",
+    cover: "/images/projects/agro-allied-app/cover",
+    gallery: ["/images/projects/agro-allied-app/cover"],
+    marqueeRow: 2,
+    order: 12,
+    draft: false,
+  },
+  {
+    slug: "usbond",
+    title: "UsBond",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Logo Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/i8k16y3xdshipbl",
+    summary:
+      "Logo and identity design for UsBond, a London brand built for those who dream without borders.",
+    overview:
+      'UsBond is a London based brand with the line "For Those Who Dream Without Borders" and an established 1988 mark. The project gave it a clean wordmark identity in off white, red, black and yellow.',
+    challenge:
+      "The identity had to feel established and premium while staying simple enough to work as a single strong wordmark.",
+    approach:
+      "Designed the usbond wordmark with its red opening letters and yellow full stop, plus the supporting identity presentation across seven pages.",
+    outcome:
+      "A confident, minimal identity that reads clearly at any size and carries the brand story in one line.",
+    cover: "/images/projects/usbond/cover",
+    gallery: ["/images/projects/usbond/cover"],
+    marqueeRow: 1,
+    order: 13,
+    draft: false,
+  },
+  {
+    slug: "trenztech-social",
+    title: "TrenzTech Social Media",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Social Designer",
+    tools: ["Canva", "Adobe Photoshop"],
+    liveUrl: "https://canva.link/dnn357u44bcxrju",
+    summary: "Social media design package for TrenzTech, a technology brand.",
+    overview:
+      "TrenzTech is a technology brand covering digital transformation, web and mobile app development. The project delivered its social media design package in dark purple, black, white and pink.",
+    challenge:
+      "Tech services are hard to show in a feed. Each post had to make an abstract service feel concrete and worth stopping for.",
+    approach:
+      "Designed eighteen pages of social media flyers covering services, offers and brand messages in one consistent visual system.",
+    outcome:
+      "A ready to post social package that presents TrenzTech services clearly and consistently.",
+    cover: "/images/projects/trenztech-social/cover",
+    gallery: ["/images/projects/trenztech-social/cover"],
+    marqueeRow: 2,
+    order: 14,
+    draft: false,
+  },
+  {
+    slug: "restaurant-app",
+    title: "FreshGo Restaurant App",
+    category: ["Product UI"],
+    year: "2026",
+    role: "Product & UI/UX Designer",
+    tools: ["Figma", "Canva"],
+    liveUrl: "https://canva.link/43ru66268k41653",
+    summary: "Restaurant app design for fresh, quality local food.",
+    overview:
+      "FreshGo is a restaurant app concept in green and white, presented across nine pages. Onboarding promises fresh and quality local food, brought to your doorstep with ease and speed.",
+    challenge:
+      "Food apps win or lose on appetite and trust in the first screens, before a user ever sees a menu.",
+    approach:
+      "Designed the mobile onboarding and app presentation, with full screen food photography, clear headlines and simple next step actions.",
+    outcome: "A fresh, appetising mobile experience that makes local food feel quality and close.",
+    cover: "/images/projects/restaurant-app/cover",
+    gallery: ["/images/projects/restaurant-app/cover"],
+    marqueeRow: 1,
+    order: 15,
+    draft: false,
+  },
+  {
+    slug: "social-chaos-podcast",
+    title: "Social Chaos Podcast",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Visual Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/b2v4j7h3cpaprh1",
+    summary: "Podcast branding with a stacked wordmark in pink, orange and pale yellow.",
+    overview:
+      "Social Chaos is a podcast brand. The project built a loud, playful identity around a stacked wordmark that works on cover art and social posts.",
+    challenge:
+      "Podcast artwork competes in small squares on streaming apps, so the name had to stay readable and recognisable at thumbnail size.",
+    approach:
+      "Designed the stacked Social Chaos wordmark, colour palette of pale yellow, pink and orange, and the supporting brand presentation across fourteen pages.",
+    outcome: "A bold podcast identity that holds together from cover art to social promotion.",
+    cover: "/images/projects/social-chaos-podcast/cover",
+    gallery: ["/images/projects/social-chaos-podcast/cover"],
+    marqueeRow: 2,
+    order: 16,
+    draft: false,
+  },
+  {
+    slug: "mettawork",
+    title: "Mettawork",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Visual Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/scz2zhzw8jno0vk",
+    summary: "Blue and cream identity system across apparel, tags, phone and tote.",
+    overview:
+      "Mettawork is a brand identity presented as a full application grid: watch, shirt, tags, phone, tote bag and pattern, in blue, cream and white across ten pages.",
+    challenge:
+      "The identity had to hold together on everything from a small tag to a shirt, without losing its mark.",
+    approach:
+      "Designed the Mettawork symbol and wordmark, pattern system and brand applications across apparel and digital touchpoints.",
+    outcome: "A complete identity system that shows exactly how the brand lives in the real world.",
+    cover: "/images/projects/mettawork/cover",
+    gallery: ["/images/projects/mettawork/cover"],
+    marqueeRow: 1,
+    order: 17,
+    draft: false,
+  },
+  {
+    slug: "meme-casino",
+    title: "Meme Casino",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Social Designer",
+    tools: ["Canva", "Adobe Photoshop"],
+    liveUrl: "https://canva.link/i5kujnefo1oxriq",
+    summary: "Casino social media design bundle in purple, pink and white.",
+    overview:
+      "Meme Casino is a casino social brand. The project is a sixteen page design bundle of posts including jackpot, trivia and big win creatives for Wild Meme Casino.",
+    challenge:
+      "Casino feeds move fast. Every post needed high energy and instant readability while staying inside one recognisable brand look.",
+    approach:
+      "Designed the social post bundle in purple, pink and white, with bold headlines, game imagery and a consistent layout system.",
+    outcome:
+      "A full set of scroll stopping casino posts the brand can publish as one campaign look.",
+    cover: "/images/projects/meme-casino/cover",
+    gallery: ["/images/projects/meme-casino/cover"],
+    marqueeRow: 2,
+    order: 18,
+    draft: false,
+  },
+  {
+    slug: "qstore",
+    title: "Qstore",
+    category: ["Product UI"],
+    year: "2026",
+    role: "Product & UI/UX Designer",
+    tools: ["Figma", "Canva"],
+    liveUrl: "https://canva.link/39cuz0g7sedu2kv",
+    summary: "Store dashboard interface for income, customers and sales statistics.",
+    overview:
+      "Qstore is a store management dashboard in white, green and black. The six page presentation shows income, customer numbers, popular products, top clients and sales statistics.",
+    challenge:
+      "Store owners need the health of the business at a glance, without hunting through screens for the numbers that matter.",
+    approach:
+      "Designed the dashboard interface, navigation, stat cards, client list, messages panel and statistics charts.",
+    outcome:
+      "A clean dashboard that puts income, customers and product performance on one clear screen.",
+    cover: "/images/projects/qstore/cover",
+    gallery: ["/images/projects/qstore/cover"],
+    marqueeRow: 1,
+    order: 19,
+    draft: false,
+  },
+  {
+    slug: "hydro-plus",
+    title: "Hydro Plus",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Packaging Designer",
+    tools: ["Canva", "Adobe Illustrator", "Photoshop"],
+    liveUrl: "https://canva.link/h5r0t5qfz4ga54n",
+    summary: "Brand identity and packaging design for a hydration drinks brand.",
+    overview:
+      "Hydro Plus is a hydration brand. The project created a fresh identity and packaging look that stands out on shelf and on screen.",
+    challenge:
+      "Drinks packaging competes at a glance. The design had to communicate freshness and energy instantly, while staying clean enough to read at small sizes.",
+    approach:
+      "Designed the brand identity, label and packaging visuals, colour system and supporting social flyer designs.",
+    outcome:
+      "A shelf ready identity with a clear, refreshing look that extends from bottle to social media without losing consistency.",
+    cover: "/images/projects/hydro-plus/cover",
+    gallery: ["/images/projects/hydro-plus/cover"],
+    marqueeRow: 2,
+    order: 20,
+    draft: false,
+  },
+  {
+    slug: "polycarp-brand-guide",
+    title: "Polycarp Beauty Brand Guide",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Visual Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/d9uiuacz84prdoe",
+    summary: "Beauty brand guide with an elegant PB monogram in cream and brown.",
+    overview:
+      "Polycarp Beauty is a beauty brand. This six page brand guide sets out its identity: a serif PB monogram and wordmark in cream and brown. The brand name is spelled Polycarp.",
+    challenge:
+      "Beauty branding must feel elegant and premium while giving clear rules anyone can follow.",
+    approach:
+      "Designed the Polycarp Beauty monogram, wordmark, colour direction and the brand guide presentation.",
+    outcome: "A refined identity with a guide that keeps every future design on brand.",
+    cover: "/images/projects/polycarp-brand-guide/cover",
+    gallery: ["/images/projects/polycarp-brand-guide/cover"],
+    marqueeRow: 1,
+    order: 21,
+    draft: false,
+  },
+  {
+    slug: "wallet-app",
+    title: "Mobank Wallet App",
+    category: ["Product UI"],
+    year: "2026",
+    role: "Product & UI/UX Designer",
+    tools: ["Figma", "Canva"],
+    liveUrl: "https://canva.link/3y5tq3bnv7f0wpx",
+    summary: "Wallet app design for balance, cards, transfers and payments.",
+    overview:
+      "Mobank is a wallet app presented in purple and white across nine pages. Screens cover balance, card, transfer, payment, payout, top up, transactions and add card.",
+    challenge:
+      "Wallet apps carry people's money, so every screen must feel secure, calm and obvious to use.",
+    approach:
+      "Designed the mobile wallet screens and presentation, keeping balance and key actions front and centre.",
+    outcome: "A clean wallet experience where everyday money actions are one tap away.",
+    cover: "/images/projects/wallet-app/cover",
+    gallery: ["/images/projects/wallet-app/cover"],
+    marqueeRow: 2,
+    order: 22,
+    draft: false,
+  },
+  {
+    slug: "logo-ideas",
+    title: "Logo Ideas",
+    category: ["Brand"],
+    year: "2026",
+    role: "Logo & Brand Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/5cbjfwk346bcz9f",
+    summary: "A collection of logo marks designed across different brands and industries.",
+    overview:
+      "Logo Ideas is a collection of nineteen pages of logo marks, opening with the Urban Grind coffee shop logo in black and white.",
+    challenge:
+      "Each mark had to solve a different brand in one simple shape or wordmark, without repeating the same idea twice.",
+    approach:
+      "Designed a range of logo concepts across industries, exploring wordmarks, symbols and monograms in a clean black and white presentation.",
+    outcome:
+      "A portfolio collection that shows range in logo thinking, from coffee shop branding to bold typographic marks.",
+    cover: "/images/projects/logo-ideas/cover",
+    gallery: ["/images/projects/logo-ideas/cover"],
+    marqueeRow: 1,
+    order: 23,
+    draft: false,
+  },
+  {
+    slug: "smothy",
+    title: "Smothy",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Visual Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/or81jwqvefdrbk0",
+    summary: "Finance brand identity built around smoothing financial transactions.",
+    overview:
+      'Smothy is a finance brand with the line "Smooth your financial transactions". The identity runs across eleven pages in blue, green, black and white, including phone mockups and balance messaging.',
+    challenge:
+      "Finance brands must feel trustworthy and effortless at the same time, on a phone screen first.",
+    approach:
+      "Designed the Smothy wordmark and symbol, colour system, brand grid, social visuals and phone presentation.",
+    outcome:
+      "A fresh fintech identity that looks simple to use and consistent across product and marketing.",
+    cover: "/images/projects/smothy/cover",
+    gallery: ["/images/projects/smothy/cover"],
+    marqueeRow: 2,
+    order: 24,
+    draft: false,
+  },
+  {
+    slug: "social-media-posters",
+    title: "Social Media Posters",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Graphic Designer",
+    tools: ["Canva", "Adobe Photoshop"],
+    liveUrl: "https://canva.link/vtewtkbh5rfl0pp",
+    summary: "A twenty page collection of food and product social media posters.",
+    overview:
+      "Social Media Posters is a twenty page collection of poster designs for food delivery, milkshakes, pizza, organic fruit, fashion and home products, presented on a pale green collage.",
+    challenge:
+      "Every poster sells a different product, so each one needed its own appetite appeal while the collection still felt like one body of work.",
+    approach:
+      "Designed the poster set across food and product categories, with bold offers, product photography and clear call to action hierarchy.",
+    outcome: "A versatile poster portfolio showing range across industries in one design package.",
+    cover: "/images/projects/social-media-posters/cover",
+    gallery: ["/images/projects/social-media-posters/cover"],
+    marqueeRow: 1,
+    order: 25,
+    draft: false,
+  },
+  {
+    slug: "quale",
+    title: "Quale",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Visual Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/k20ee66gq7ximby",
+    summary: "Brand identity design with a clean, premium visual system.",
+    overview:
+      "Quale needed a refined brand identity that feels premium and trustworthy across every touchpoint.",
+    challenge:
+      "The identity had to balance elegance with clarity, so the brand reads as high quality without becoming complicated or hard to apply.",
+    approach:
+      "Designed the logo, colour and typography system, brand applications and social design templates in one disciplined visual language.",
+    outcome:
+      "A premium, consistent identity system that is easy to apply across print, packaging and digital content.",
+    cover: "/images/projects/quale/cover",
+    gallery: ["/images/projects/quale/cover"],
+    marqueeRow: 2,
+    order: 26,
+    draft: false,
+  },
+  {
+    slug: "andrexchange",
+    title: "AndreXchange",
+    category: ["Brand"],
+    year: "2024",
+    role: "Brand & Social Designer",
+    tools: ["Canva", "Adobe Photoshop"],
+    liveUrl: "https://canva.link/9utur8nbckpxxyr",
+    summary: "Crypto social media design bundle from 2024 in purple, white and pink.",
+    overview:
+      "AndreXchange is a crypto brand. This ten page design bundle from 2024 covers trading, secure transactions and offers, with Andre's Creation credited in the footer.",
+    challenge:
+      "Crypto posts must build trust fast. Each design had to look secure and rewarding without becoming cluttered.",
+    approach:
+      "Designed the full social bundle in purple, white and pink, with coin and wallet imagery and a consistent campaign layout.",
+    outcome: "A complete crypto social package with one recognisable look across every post.",
+    cover: "/images/projects/andrexchange/cover",
+    gallery: ["/images/projects/andrexchange/cover"],
+    marqueeRow: 1,
+    order: 27,
+    draft: false,
+  },
+  {
+    slug: "growin",
+    title: "growin",
+    category: ["Brand"],
+    year: "2026",
+    role: "Logo & Brand Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/ovhy5pvn1a1ncte",
+    summary: "Geometric G logo with a sprout, constructed on a precise grid.",
+    overview:
+      "growin is a brand built around growth. The logo is a geometric G with a sprout rising from its centre, shown with its construction grid across eight pages.",
+    challenge:
+      "The mark had to say growth without a literal leaf illustration, and stay balanced as a single geometric form.",
+    approach:
+      "Designed the G and sprout symbol on a construction grid, with the grey presentation showing how the mark is built.",
+    outcome: "A clean, systematic logo that communicates growth in one confident shape.",
+    cover: "/images/projects/growin/cover",
+    gallery: ["/images/projects/growin/cover"],
+    marqueeRow: 2,
+    order: 28,
+    draft: false,
+  },
+  {
+    slug: "wallet-app-mobile-ui",
+    title: "Wallet App Mobile UI",
+    category: ["Product UI"],
+    year: "2026",
+    role: "Product & UI/UX Designer",
+    tools: ["Figma", "Canva"],
+    liveUrl: "https://canva.link/j94d6tm2makgumb",
+    summary: "Mobile wallet design for payments, top ups, crypto, giftcards and rewards.",
+    overview:
+      "This mobile UI and UX design for a wallet app runs in blue and white across five pages. It opens with a personal greeting and wallet balance, then add and withdraw actions, quick actions for crypto, giftcards, top up, electricity and betting, rewards and transaction history.",
+    challenge:
+      "One wallet handling this many services can easily feel crowded. The home screen had to stay simple while everything stayed reachable.",
+    approach:
+      "Designed the mobile screens, balance header, quick action grid and transaction history in a clean blue system.",
+    outcome:
+      "A friendly wallet interface that keeps many services organised on one calm home screen.",
+    cover: "/images/projects/wallet-app-mobile-ui/cover",
+    gallery: ["/images/projects/wallet-app-mobile-ui/cover"],
+    marqueeRow: 1,
+    order: 29,
+    draft: false,
+  },
+  {
+    slug: "kome",
+    title: "Kome",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Social Designer",
+    tools: ["Canva", "Adobe Illustrator", "Photoshop"],
+    liveUrl: "https://canva.link/315yqn7t8wbpsk7",
+    summary: "Restaurant and food brand identity with social media design system.",
+    overview:
+      "Kome is a restaurant and food brand. The project built an identity that makes the food the hero while keeping every design recognisably Kome.",
+    challenge:
+      "Food brands post constantly. The system had to stay fresh across many posts without drifting off brand or looking repetitive.",
+    approach:
+      "Designed the logo and identity system, menu and flyer designs, and a social media design system with consistent layout, colour and typography.",
+    outcome:
+      "A recognisable food brand with a repeatable design system for menus, flyers and daily social content.",
+    cover: "/images/projects/kome/cover",
+    gallery: ["/images/projects/kome/cover"],
+    marqueeRow: 2,
+    order: 30,
+    draft: false,
+  },
+  {
+    slug: "country-chicken-logo",
+    title: "country Chicken Logo",
+    category: ["Brand"],
+    year: "2026",
+    role: "Logo & Brand Designer",
+    tools: ["Canva", "Adobe Illustrator"],
+    liveUrl: "https://canva.link/6euwbhp2j3xgdym",
+    summary: "A bold black chicken logo mark built from one flowing shape.",
+    overview:
+      'This project is a chicken logo built around a rooster head and a C shaped body, presented in black on white across fifteen pages. The Canva design title is "country Chicken Logo", spelled exactly that way.',
+    challenge:
+      "The mark had to read as a chicken instantly, with no detail that would break down at small sizes on packaging or signage.",
+    approach:
+      "Designed the single shape chicken mark and its presentation, keeping the form bold, simple and memorable.",
+    outcome:
+      "A strong, ownable logo that works in one colour across print, packaging and digital use.",
+    cover: "/images/projects/country-chicken-logo/cover",
+    gallery: ["/images/projects/country-chicken-logo/cover"],
+    marqueeRow: 1,
+    order: 31,
+    draft: false,
+  },
+  {
+    slug: "polycarp-social",
+    title: "Polycarp Beauty Social Media",
+    category: ["Brand"],
+    year: "2026",
+    role: "Brand & Social Designer",
+    tools: ["Canva", "Adobe Photoshop"],
+    liveUrl: "https://canva.link/70jjsgi9c9x53rr",
+    summary: "Beauty social media flyers in brown, black and gold.",
+    overview:
+      "This project is the social media flyer set for Polycarp Beauty, six pages in brown, black and gold with bold beauty photography and confident headlines.",
+    challenge:
+      "Beauty feeds are crowded. Each flyer had to feel premium and personal while keeping the Polycarp identity front and centre.",
+    approach:
+      "Designed the social flyer grid, headline hierarchy, photo treatment and brand placement across the set.",
+    outcome: "A consistent, premium social look the brand can post from with confidence.",
+    cover: "/images/projects/polycarp-social/cover",
+    gallery: ["/images/projects/polycarp-social/cover"],
+    marqueeRow: 2,
+    order: 32,
+    draft: false,
+  },
+  {
+    slug: "natliz",
+    title: "NatLiz",
+    category: ["Brand"],
+    year: "2026",
+    role: "Flyer & Brand Designer",
+    tools: ["Canva", "Adobe Photoshop"],
+    liveUrl: "https://canva.link/9o91shkp87gagrb",
+    summary: "Flyer and brand visual design for NatLiz Stores.",
+    overview:
+      "NatLiz Stores needed bold flyer designs that sell products clearly and carry the store identity.",
+    challenge:
+      "Retail flyers must show offers fast. Prices, products and brand had to read clearly at a glance, in print and on phone screens.",
+    approach:
+      "Designed the flyer layouts, product presentation, offer hierarchy and brand visuals including the NatLiz logo treatment inside the designs.",
+    outcome:
+      "Clear, sales focused flyers the store can reuse for promotions, with consistent branding across every design.",
+    cover: "/images/projects/natliz/cover",
+    gallery: ["/images/projects/natliz/cover"],
+    marqueeRow: 1,
+    order: 33,
     draft: false,
   },
 ];
