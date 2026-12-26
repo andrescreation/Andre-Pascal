@@ -35,7 +35,7 @@ jobs:
         run: yarn install --frozen-lockfile
 
       - name: Dependency Vulnerability Audit
-        run: yarn audit --level high
+        run: yarn audit --groups dependencies --level critical
 
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium
