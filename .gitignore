@@ -16,6 +16,9 @@
 # raw images (optimized into public/images/)
 /images-raw/
 
+# local reference docs (kept on disk, excluded from git)
+/docs/
+
 # misc
 .DS_Store
 *.pem

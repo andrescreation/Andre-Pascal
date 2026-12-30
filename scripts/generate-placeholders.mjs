@@ -99,6 +99,7 @@ async function run() {
   );
 
   const projectImages = {
+    brackwaters: ["cover", "detail"],
     dripnex: ["cover", "detail"],
     finova: ["cover", "detail"],
     dashboard: ["cover", "detail"],

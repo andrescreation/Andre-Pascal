@@ -45,16 +45,36 @@ test.describe("work and projects", () => {
     await expect(page.getByTestId("marquee-row-1")).toHaveCount(0);
   });
 
-  test("/projects filters by category", async ({ page }) => {
+  test("/projects filters by category and paginates (9 desktop / 6 mobile)", async ({
+    page,
+    isMobile,
+  }) => {
     await page.goto("/projects");
     const grid = page.getByTestId("projects-grid");
-    await expect(grid.locator("a")).toHaveCount(publishedProjects.length);
+    const pageSize = isMobile ? 6 : 9;
 
+    await expect(grid.locator("a")).toHaveCount(Math.min(pageSize, publishedProjects.length));
+
+    const pagination = page.getByTestId("projects-pagination");
+    await expect(pagination).toBeVisible();
+
+    // Go to page 2 and verify next slice renders
+    await pagination.getByRole("button", { name: "Page 2" }).click();
+    await expect(pagination.getByRole("button", { name: "Page 2" })).toHaveAttribute(
+      "aria-current",
+      "page",
+    );
+
+    // Switching category resets to page 1 and paginates filtered results
     await page.getByRole("button", { name: "Brand" }).click();
     const brandCount = publishedProjects.filter((p) => p.category.includes("Brand")).length;
-    await expect(grid.locator("a")).toHaveCount(brandCount);
+    await expect(grid.locator("a")).toHaveCount(Math.min(pageSize, brandCount));
+    await expect(pagination.getByRole("button", { name: "Page 1" })).toHaveAttribute(
+      "aria-current",
+      "page",
+    );
 
     await page.getByRole("button", { name: "All" }).click();
-    await expect(grid.locator("a")).toHaveCount(publishedProjects.length);
+    await expect(grid.locator("a")).toHaveCount(Math.min(pageSize, publishedProjects.length));
   });
 });
