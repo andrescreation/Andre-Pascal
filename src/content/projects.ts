@@ -3,6 +3,29 @@ import { ProjectSchema, type Project } from "./schema";
 
 const rawProjects: Project[] = [
   {
+    slug: "brackwaters",
+    title: "Brackwater Civil Group",
+    category: ["Web", "Product UI"],
+    year: "2026",
+    role: "Brand & Web Designer, Full-Stack Builder",
+    tools: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP", "Vercel"],
+    liveUrl: "https://brackwaters.vercel.app",
+    summary: "Heavy civil construction website with markets, capabilities, careers and bid portal.",
+    overview:
+      "Brackwater Civil Group is a self-performing heavy civil contractor working for departments of transportation, utilities and coastal towns across Georgia, South Carolina and North Carolina. This project is the complete company website: presenting markets, delivered projects, self-performed capabilities, safety record, service areas, careers, prequalification and the bid portal.",
+    challenge:
+      "Public owners, utilities and general contractors look for proof: delivered projects, safety numbers, bonding and prequalification readiness, and a clear route to bid or partner. Brackwater needed a site with the polish of a modern product company and the depth of a serious contractor across sixty-plus pages.",
+    approach:
+      "I designed and built a proof-first system opening with a full-screen hero video and a lime proof card (58 bridges, 68 pump stations, 0.71 EMR). I built mega dropdown navigation, site search, an Ask us chat drawer, interactive fit checker, project filters, topographic contour decorations and scroll-driven section reveals.",
+    outcome:
+      "A complete, live construction website deployed on Vercel where owners, subcontractors and job seekers can reach prequalification, the bid portal, careers or contact in seconds across sixty-plus pages.",
+    cover: "/images/projects/brackwaters/cover",
+    gallery: ["/images/projects/brackwaters/detail"],
+    marqueeRow: 1,
+    order: 0,
+    draft: false,
+  },
+  {
     slug: "dripnex",
     title: "Dripnex",
     category: ["Web", "Product UI"],
